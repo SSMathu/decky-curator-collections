@@ -1,0 +1,16 @@
+{
+  "name": "Curator Collections",
+  "author": "Custom",
+  "api_version": 1,
+  "flags": [],
+  "publish": {
+    "tags": [
+      "library",
+      "curator",
+      "collections",
+      "filters"
+    ],
+    "description": "Turn Steam Curator lists and Steam Store filters into auto-synced library collections.",
+    "image": ""
+  }
+}
